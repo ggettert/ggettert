@@ -22,21 +22,24 @@ I'm working on semantic recall, temporal knowledge, provenance, scoped access, a
 
 | Project | What it does |
 |---|---|
-| [FleetMind](https://github.com/Continuous-Agentics/fleetmind) | Deploys and manages OpenClaw multi-agent fleets |
+| [OpenClaw MemPalace Memory](https://github.com/ggettert/openclaw-mempalace-memory) | Gives OpenClaw agents lasting MemPalace memory, recalling before each turn and remembering only the chats you allow |
 | [OpenClaw LangGraph Bridge](https://github.com/ggettert/openclaw-langgraph-bridge) | Connects OpenClaw conversations to durable LangGraph workflows |
+| [FleetMind](https://github.com/Continuous-Agentics/fleetmind) | Deploys and manages OpenClaw multi-agent fleets |
 | [FleetMind Delegation](https://github.com/Continuous-Agentics/fleetmind-delegation) | Provides shared task-delegation components for FleetMind and OpenClaw |
 
 ## Packages
 
+[![npm: MemPalace memory](https://img.shields.io/npm/v/@ggettert/openclaw-mempalace-memory?label=mempalace-memory)](https://www.npmjs.com/package/@ggettert/openclaw-mempalace-memory)
+[![npm: LangGraph bridge](https://img.shields.io/npm/v/@ggettert/openclaw-langgraph-bridge?label=langgraph-bridge)](https://www.npmjs.com/package/@ggettert/openclaw-langgraph-bridge)
 [![npm: FleetMind](https://img.shields.io/npm/v/@continuous-agentics/fleetmind?label=fleetmind)](https://www.npmjs.com/package/@continuous-agentics/fleetmind)
 [![npm: delegation-core](https://img.shields.io/npm/v/@continuous-agentics/delegation-core?label=delegation-core)](https://www.npmjs.com/package/@continuous-agentics/delegation-core)
 [![npm: OpenClaw delegation](https://img.shields.io/npm/v/@continuous-agentics/openclaw-fleetmind-delegation?label=openclaw-delegation)](https://www.npmjs.com/package/@continuous-agentics/openclaw-fleetmind-delegation)
-[![npm: LangGraph bridge](https://img.shields.io/npm/v/@ggettert/openclaw-langgraph-bridge?label=langgraph-bridge)](https://www.npmjs.com/package/@ggettert/openclaw-langgraph-bridge)
 
+- [`@ggettert/openclaw-mempalace-memory`](https://www.npmjs.com/package/@ggettert/openclaw-mempalace-memory) — MemPalace memory for OpenClaw agents, with privacy rules for which chats are remembered
+- [`@ggettert/openclaw-langgraph-bridge`](https://www.npmjs.com/package/@ggettert/openclaw-langgraph-bridge) — durable LangGraph workflows from OpenClaw conversations
 - [`@continuous-agentics/fleetmind`](https://www.npmjs.com/package/@continuous-agentics/fleetmind) — tools for deploying and managing OpenClaw agent fleets
 - [`@continuous-agentics/delegation-core`](https://www.npmjs.com/package/@continuous-agentics/delegation-core) — shared, versioned task-delegation contracts
 - [`@continuous-agentics/openclaw-fleetmind-delegation`](https://www.npmjs.com/package/@continuous-agentics/openclaw-fleetmind-delegation) — OpenClaw integration for FleetMind delegation
-- [`@ggettert/openclaw-langgraph-bridge`](https://www.npmjs.com/package/@ggettert/openclaw-langgraph-bridge) — durable LangGraph workflows from OpenClaw conversations
 
 ## Open source
 
