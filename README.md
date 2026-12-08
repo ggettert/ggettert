@@ -43,7 +43,7 @@ I'm working on semantic recall, temporal knowledge, provenance, scoped access, a
 
 ## Open source
 
-I enjoy contributing to projects in the agent-tooling ecosystem, including [MemPalace](https://github.com/mempalace/mempalace) and [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw).
+I enjoy contributing to projects in the agent-tooling ecosystem, including [MemPalace](https://github.com/mempalace/mempalace) and [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw). Most recently, I added [SSH over AWS Session Manager](https://github.com/openclaw/crabbox/pull/3128) to OpenClaw's [Crabbox](https://github.com/openclaw/crabbox), so it can lease AWS machines without inbound SSH or public IPs.
 
 ## Let's build something
 
